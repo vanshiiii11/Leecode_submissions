@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1025-divisor-game](https://github.com/vanshiiii11/Leecode_submissions/tree/master/1025-divisor-game) |
 | [1154-day-of-the-year](https://github.com/vanshiiii11/Leecode_submissions/tree/master/1154-day-of-the-year) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/vanshiiii11/Leecode_submissions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
+| [1518-water-bottles](https://github.com/vanshiiii11/Leecode_submissions/tree/master/1518-water-bottles) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/vanshiiii11/Leecode_submissions/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2119-a-number-after-a-double-reversal](https://github.com/vanshiiii11/Leecode_submissions/tree/master/2119-a-number-after-a-double-reversal) |
 | [2769-find-the-maximum-achievable-number](https://github.com/vanshiiii11/Leecode_submissions/tree/master/2769-find-the-maximum-achievable-number) |
@@ -304,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/vanshiiii11/Leecode_submissions/tree/master/0054-spiral-matrix) |
 | [0867-transpose-matrix](https://github.com/vanshiiii11/Leecode_submissions/tree/master/0867-transpose-matrix) |
+| [1518-water-bottles](https://github.com/vanshiiii11/Leecode_submissions/tree/master/1518-water-bottles) |
 | [3028-ant-on-the-boundary](https://github.com/vanshiiii11/Leecode_submissions/tree/master/3028-ant-on-the-boundary) |
 ## Backtracking
 |  |
