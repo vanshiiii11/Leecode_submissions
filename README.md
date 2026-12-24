@@ -242,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/vanshiiii11/Leecode_submissions/tree/master/0678-valid-parenthesis-string) |
 | [1154-day-of-the-year](https://github.com/vanshiiii11/Leecode_submissions/tree/master/1154-day-of-the-year) |
 | [1436-destination-city](https://github.com/vanshiiii11/Leecode_submissions/tree/master/1436-destination-city) |
+| [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/vanshiiii11/Leecode_submissions/tree/master/1784-check-if-binary-string-has-at-most-one-segment-of-ones) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/vanshiiii11/Leecode_submissions/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [3110-score-of-a-string](https://github.com/vanshiiii11/Leecode_submissions/tree/master/3110-score-of-a-string) |
 ## Bracket Sequences
