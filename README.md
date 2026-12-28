@@ -246,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/vanshiiii11/Leecode_submissions/tree/master/1784-check-if-binary-string-has-at-most-one-segment-of-ones) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/vanshiiii11/Leecode_submissions/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [3110-score-of-a-string](https://github.com/vanshiiii11/Leecode_submissions/tree/master/3110-score-of-a-string) |
+| [3114-latest-time-you-can-obtain-after-replacing-characters](https://github.com/vanshiiii11/Leecode_submissions/tree/master/3114-latest-time-you-can-obtain-after-replacing-characters) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -421,6 +422,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2367-number-of-arithmetic-triplets](https://github.com/vanshiiii11/Leecode_submissions/tree/master/2367-number-of-arithmetic-triplets) |
+| [3114-latest-time-you-can-obtain-after-replacing-characters](https://github.com/vanshiiii11/Leecode_submissions/tree/master/3114-latest-time-you-can-obtain-after-replacing-characters) |
 ## Prefix Sum
 |  |
 | ------- |
