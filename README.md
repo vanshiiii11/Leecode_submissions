@@ -183,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1822-sign-of-the-product-of-an-array](https://github.com/vanshiiii11/Leecode_submissions/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/vanshiiii11/Leecode_submissions/tree/master/2057-smallest-index-with-equal-value) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/vanshiiii11/Leecode_submissions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/vanshiiii11/Leecode_submissions/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2367-number-of-arithmetic-triplets](https://github.com/vanshiiii11/Leecode_submissions/tree/master/2367-number-of-arithmetic-triplets) |
 | [2475-number-of-unequal-triplets-in-array](https://github.com/vanshiiii11/Leecode_submissions/tree/master/2475-number-of-unequal-triplets-in-array) |
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/vanshiiii11/Leecode_submissions/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
@@ -253,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/vanshiiii11/Leecode_submissions/tree/master/1784-check-if-binary-string-has-at-most-one-segment-of-ones) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/vanshiiii11/Leecode_submissions/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/vanshiiii11/Leecode_submissions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/vanshiiii11/Leecode_submissions/tree/master/2185-counting-words-with-a-given-prefix) |
 | [3110-score-of-a-string](https://github.com/vanshiiii11/Leecode_submissions/tree/master/3110-score-of-a-string) |
 | [3114-latest-time-you-can-obtain-after-replacing-characters](https://github.com/vanshiiii11/Leecode_submissions/tree/master/3114-latest-time-you-can-obtain-after-replacing-characters) |
 ## Bracket Sequences
@@ -436,4 +438,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3028-ant-on-the-boundary](https://github.com/vanshiiii11/Leecode_submissions/tree/master/3028-ant-on-the-boundary) |
+## String Matching
+|  |
+| ------- |
+| [2185-counting-words-with-a-given-prefix](https://github.com/vanshiiii11/Leecode_submissions/tree/master/2185-counting-words-with-a-given-prefix) |
 <!---LeetCode Topics End-->
