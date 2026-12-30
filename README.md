@@ -181,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1470-shuffle-the-array](https://github.com/vanshiiii11/Leecode_submissions/tree/master/1470-shuffle-the-array) |
 | [1748-sum-of-unique-elements](https://github.com/vanshiiii11/Leecode_submissions/tree/master/1748-sum-of-unique-elements) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/vanshiiii11/Leecode_submissions/tree/master/1822-sign-of-the-product-of-an-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/vanshiiii11/Leecode_submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/vanshiiii11/Leecode_submissions/tree/master/2057-smallest-index-with-equal-value) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/vanshiiii11/Leecode_submissions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/vanshiiii11/Leecode_submissions/tree/master/2185-counting-words-with-a-given-prefix) |
@@ -253,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1436-destination-city](https://github.com/vanshiiii11/Leecode_submissions/tree/master/1436-destination-city) |
 | [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/vanshiiii11/Leecode_submissions/tree/master/1784-check-if-binary-string-has-at-most-one-segment-of-ones) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/vanshiiii11/Leecode_submissions/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/vanshiiii11/Leecode_submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/vanshiiii11/Leecode_submissions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/vanshiiii11/Leecode_submissions/tree/master/2185-counting-words-with-a-given-prefix) |
 | [3110-score-of-a-string](https://github.com/vanshiiii11/Leecode_submissions/tree/master/3110-score-of-a-string) |
@@ -273,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/vanshiiii11/Leecode_submissions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0881-boats-to-save-people](https://github.com/vanshiiii11/Leecode_submissions/tree/master/0881-boats-to-save-people) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/vanshiiii11/Leecode_submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/vanshiiii11/Leecode_submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2367-number-of-arithmetic-triplets](https://github.com/vanshiiii11/Leecode_submissions/tree/master/2367-number-of-arithmetic-triplets) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/vanshiiii11/Leecode_submissions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2903-find-indices-with-index-and-value-difference-i](https://github.com/vanshiiii11/Leecode_submissions/tree/master/2903-find-indices-with-index-and-value-difference-i) |
